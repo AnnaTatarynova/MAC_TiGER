@@ -1,0 +1,5 @@
+Intel(R) Xeon(R) CPU @ 2.20GHz
+Linux-6.6.159+-x86_64-with-glibc2.39
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+C++17 -O3 | steady_clock | 5 warmups + 100 trials per level | single thread | RNG included

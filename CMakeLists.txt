@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(TiGER LANGUAGES CXX)
+add_executable(tiger main.cpp)
+target_compile_features(tiger PRIVATE cxx_std_17)
+enable_testing()
+foreach(level 128 192 256)
+  add_test(NAME ring_${level} COMMAND tiger ${level})
+endforeach()

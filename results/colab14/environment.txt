@@ -1,0 +1,6 @@
+Linux 6.6.159+ x86_64
+model name	: Intel(R) Xeon(R) CPU @ 2.20GHz
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+C++17 -O3, 1 thread, 5 warmups, 100 trials
+OpenSSL 3.5.4 30 Sep 2025
+900 measured round trips PASS
